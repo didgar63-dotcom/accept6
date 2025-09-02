@@ -1,0 +1,4 @@
+name,level,language,country,tuition_estimate,application_deadline,apply_url,conditional_flag,conditional_details,min_language_requirements,min_gpa,evidence_url,confidence_score
+MSc Computer Science,masters,English,Canada,18000,2025-12-01,https://example.edu/apply,false,,{"IELTS":6.5},3.0,https://example.edu/cs,0.82
+BSc Data Science,bachelor,English,Germany,0,2025-07-15,https://example.edu/apply,true,"Foundation year required",{"IELTS":6.0},2.5,https://example.edu/ds,0.76
+MBA,mba,English,UAE,25000,2025-10-01,https://example.edu/apply,false,,{"IELTS":6.5},3.0,https://example.edu/mba,0.7
